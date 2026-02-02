@@ -1,4 +1,4 @@
-FS25 Texture Tools Kit
+# FS25 Texture Tools Kit
 
 FS25 Texture Tools Kit is a Blender addon designed to help Farming Simulator 25 modders quickly preview and bake dirt and wear masks directly in the viewport.
 It provides a non-destructive preview material and one-click baking for clean black & white texture outputs.
